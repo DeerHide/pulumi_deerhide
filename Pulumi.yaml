@@ -1,0 +1,10 @@
+name: pulumi_deerhide
+description: A minimal Deerhide Python Pulumi program
+main: src/__main__.py
+runtime:
+  name: python
+  options:
+    toolchain: poetry
+    virtualenv: .venv
+backend:
+  url: s3://minio.bunryl.deerhide.run/pulumi-backend-clb-deerhide-run?region=us-east-1
